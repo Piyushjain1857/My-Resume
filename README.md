@@ -1,5 +1,3 @@
-# My-Resume
-
 # PIYUSH JAIN
 **B.Tech AI & ML Student | Full-Stack Developer**
 
